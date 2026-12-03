@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="VibeLive - Live streaming, audio parties and entertainment.">
+  <title>VibeLive — Live Beyond Limits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">
+  ✨ Welcome to VibeLive — Your world of entertainment
+  <span>Explore the experience →</span>
+</div>
+
+<header class="navbar">
+  <a href="#" class="brand"><span class="brand-icon">V</span> Vibe<span>Live</span></a>
+
+  <nav id="navLinks">
+    <a href="#home" class="active">Home</a>
+    <a href="#live">Live</a>
+    <a href="#pk">PK Battle</a>
+    <a href="#party">Audio Party</a>
+    <a href="#gifts">Gifts</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="wallet" onclick="showWallet()">🪙 <span id="coinBalance">12,500</span></button>
+    <button class="login-btn" onclick="openModal()">Sign In</button>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow"><span class="live-dot"></span> YOUR SOCIAL ENTERTAINMENT WORLD</div>
+    <h1>Feel The <span>Vibe.</span><br>Live The Moment.</h1>
+    <p>Connect with creators, join exciting live rooms, experience epic battles and make unforgettable memories.</p>
+    <div class="hero-actions">
+      <a href="#live" class="primary-btn">Explore Live Rooms ↗</a>
+      <a href="#party" class="secondary-btn">Explore Party Rooms</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12K+</strong><small>Creators</small></div>
+      <div><strong>850+</strong><small>Live Rooms</small></div>
+      <div><strong>24/7</strong><small>Entertainment</small></div>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="hero-orb orb-one"></div>
+    <div class="hero-orb orb-two"></div>
+    <div class="hero-main-card">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Creator">
+      <div class="hero-card-overlay">
+        <span class="live-tag">● LIVE NOW</span>
+        <h3>Discover Amazing Creators</h3>
+        <p>Join the vibe today ✨</p>
+      </div>
+    </div>
+    <div class="floating-card float-top">🎁 <span>New Gifts</span></div>
+    <div class="floating-card float-bottom">🔥 <span>Trending Live</span></div>
+  </div>
+</section>
+
+<section class="features-strip">
+  <div>🔴 <span>Live Streaming</span></div>
+  <div>⚔️ <span>PK Battles</span></div>
+  <div>🎙️ <span>Audio Parties</span></div>
+  <div>🎁 <span>Virtual Gifts</span></div>
+  <div>💬 <span>Live Chat</span></div>
+</section>
+
+<section class="section" id="live">
+  <div class="section-heading">
+    <div><span class="eyebrow">DISCOVER YOUR COMMUNITY</span><h2>Trending <span>Live Rooms</span></h2><p>Meet creators and join the conversation.</p></div>
+    <a href="#live" class="view-all">View all ↗</a>
+  </div>
+
+  <div class="filter-row">
+    <button class="filter active" onclick="filterRooms('all',this)">For You</button>
+    <button class="filter" onclick="filterRooms('music',this)">🎵 Music</button>
+    <button class="filter" onclick="filterRooms('chat',this)">💬 Chat</button>
+    <button class="filter" onclick="filterRooms('fun',this)">🎉 Entertainment</button>
+  </div>
+
+  <div class="live-grid" id="liveGrid">
+    <article class="live-card" data-category="music">
+      <div class="stream-image">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500" alt="Creator">
+        <span class="live-tag">● LIVE</span><span class="viewers">👁 2.4K</span>
+      </div>
+      <div class="stream-info"><div><h3>Music With Maya</h3><p>🎵 Music & Chill</p></div><span class="avatar-small">M</span></div>
+      <button class="join-btn" onclick="demoAction('Live room')">Join Room ↗</button>
+    </article>
+
+    <article class="live-card" data-category="chat">
+      <div class="stream-image">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500" alt="Creator">
+        <span class="live-tag">● LIVE</span><span class="viewers">👁 1.8K</span>
+      </div>
+      <div class="stream-info"><div><h3>Talk With Alex</h3><p>💬 Friends & Chat</p></div><span class="avatar-small">A</span></div>
+      <button class="join-btn" onclick="demoAction('Live room')">Join Room ↗</button>
+    </article>
+
+    <article class="live-card" data-category="fun">
+      <div class="stream-image">
+        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=500" alt="Creator">
+        <span class="live-tag">● LIVE</span><span class="viewers">👁 3.1K</span>
+      </div>
+      <div class="stream-info"><div><h3>Fun With Sarah</h3><p>🎉 Entertainment</p></div><span class="avatar-small">S</span></div>
+      <button class="join-btn" onclick="demoAction('Live room')">Join Room ↗</button>
+    </article>
+
+    <article class="live-card" data-category="music">
+      <div class="stream-image">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500" alt="Creator">
+        <span class="live-tag">● LIVE</span><span class="viewers">👁 980</span>
+      </div>
+      <div class="stream-info"><div><h3>Evening Vibes</h3><p>🎶 Music Lounge</p></div><span class="avatar-small">E</span></div>
+      <button class="join-btn" onclick="demoAction('Live room')">Join Room ↗</button>
+    </article>
+  </div>
+</section>
+
+<section class="pk-section" id="pk">
+  <div class="section-heading">
+    <div><span class="eyebrow">LET THE BATTLE BEGIN</span><h2>Epic <span>PK Battles</span></h2><p>Two creators. One challenge. Endless excitement.</p></div>
+    <span class="battle-label">⚔️ BATTLE ZONE</span>
+  </div>
+  <div class="battle-card">
+    <div class="fighter fighter-left">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="Fighter one">
+      <h3>Maya Star</h3><p>⭐ Level 24</p>
+      <strong>8,450</strong><small>Battle points</small>
+    </div>
+    <div class="battle-middle">
+      <div class="versus">VS</div>
+      <div class="score-bar"><span></span></div>
+      <p>LIVE PK BATTLE</p>
+      <button onclick="demoAction('PK Battle')">Watch Battle ↗</button>
+    </div>
+    <div class="fighter fighter-right">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500" alt="Fighter two">
+      <h3>Alex King</h3><p>⭐ Level 21</p>
+      <strong>6,920</strong><small>Battle points</small>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="party">
+  <div class="section-heading">
+    <div><span class="eyebrow">CONNECT THROUGH VOICE</span><h2>Audio <span>Party Rooms</span></h2><p>Meet new people and enjoy conversations together.</p></div>
+    <a href="#party" class="view-all">Explore all ↗</a>
+  </div>
+  <div class="party-grid">
+    <article class="party-card party-purple">
+      <span class="party-icon">🎵</span><span class="room-status">● ROOM OPEN</span>
+      <h3>Midnight Music</h3><p>Music, requests and good vibes.</p>
+      <div class="party-bottom"><span>👥 8 Speakers · 240 Listeners</span><button onclick="demoAction('Audio room')">Join ↗</button></div>
+    </article>
+    <article class="party-card party-blue">
+      <span class="party-icon">🎙️</span><span class="room-status">● ROOM OPEN</span>
+      <h3>Friends Forever</h3><p>Meet new friends and have fun.</p>
+      <div class="party-bottom"><span>👥 6 Speakers · 180 Listeners</span><button onclick="demoAction('Audio room')">Join ↗</button></div>
+    </article>
+    <article class="party-card party-pink">
+      <span class="party-icon">🎮</span><span class="room-status">● ROOM OPEN</span>
+      <h3>Gaming Lounge</h3><p>Games, challenges and community.</p>
+      <div class="party-bottom"><span>👥 5 Speakers · 96 Listeners</span><button onclick="demoAction('Audio room')">Join ↗</button></div>
+    </article>
+  </div>
+</section>
+
+<section class="gift-section" id="gifts">
+  <div class="gift-content">
+    <span class="eyebrow">MAKE EVERY MOMENT SPECIAL</span>
+    <h2>Send Love With <span>Virtual Gifts</span></h2>
+    <p>Celebrate creators with beautiful virtual gifts. Explore the demo gift collection.</p>
+    <button class="primary-btn" onclick="showGifts()">Explore Gift Store ↗</button>
+  </div>
+  <div class="gift-list">
+    <div class="gift-item">🌹<span>Rose</span><b>10 🪙</b></div>
+    <div class="gift-item">💖<span>Love</span><b>50 🪙</b></div>
+    <div class="gift-item">👑<span>Crown</span><b>500 🪙</b></div>
+    <div class="gift-item">🚀<span>Rocket</span><b>1000 🪙</b></div>
+  </div>
+</section>
+
+<section class="wallet-section">
+  <div class="wallet-content">
+    <span class="eyebrow">YOUR VIBELIVE BALANCE</span>
+    <h2>Vibe <span>Wallet</span></h2>
+    <p>Explore your demo coin balance and virtual gifts.</p>
+  </div>
+  <div class="wallet-card">
+    <div><span>🪙 DEMO COIN BALANCE</span><h2 id="walletBalance">12,500</h2><small>Demo balance · No real monetary value</small></div>
+    <button onclick="showWallet()">View Wallet ↗</button>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div><span class="eyebrow">YOUR MOMENT STARTS HERE</span><h2>Ready to Join the <span>Vibe?</span></h2><p>Explore a new world of social entertainment.</p></div>
+  <button class="primary-btn" onclick="openModal()">Get Started ↗</button>
+</section>
+</main>
+
+<footer>
+  <a href="#" class="brand"><span class="brand-icon">V</span> Vibe<span>Live</span></a>
+  <p>Connect. Create. Celebrate.</p>
+  <div class="footer-links"><a href="#home">Home</a><a href="#live">Live</a><a href="#party">Party</a><a href="#gifts">Gifts</a><a href="#safety">Safety</a></div>
+  <small>© 2026 VibeLive. All rights reserved. Demo website.</small>
+</footer>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="close-btn" onclick="closeModal()">✕</button>
+    <div class="brand modal-brand"><span class="brand-icon">V</span> Vibe<span>Live</span></div>
+    <h2>Welcome to VibeLive</h2>
+    <p>Sign in to explore the experience.</p>
+    <input type="text" id="userName" placeholder="Enter your display name">
+    <button class="primary-btn full-btn" onclick="demoLogin()">Continue</button>
+    <small>Demo interface only. No account is created.</small>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
